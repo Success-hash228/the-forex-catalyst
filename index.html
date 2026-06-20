@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Success Oloyede — Forex & Trading Writing Samples</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f9f7f4;
+    --surface: #ffffff;
+    --ink: #0e0e0e;
+    --mid: #444;
+    --muted: #888;
+    --rule: #e0dbd4;
+    --accent: #1a4d2e;
+    --gold: #c9952a;
+    --red: #c0392b;
+    --green: #1a4d2e;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  /* HEADER */
+  .header {
+    background: var(--accent);
+    color: #f0f0f0;
+    padding: 64px 56px 52px;
+    border-bottom: 4px solid var(--gold);
+  }
+  .header-kicker {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 52px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 14px;
+    letter-spacing: -0.5px;
+  }
+  .header h1 em { font-style: italic; color: var(--gold); }
+  .header-desc {
+    font-size: 14px;
+    color: rgba(240,240,240,0.65);
+    max-width: 560px;
+    margin-bottom: 28px;
+    line-height: 1.65;
+  }
+  .header-contact {
+    display: flex; gap: 24px; flex-wrap: wrap;
+  }
+  .header-contact a {
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    color: rgba(240,240,240,0.5);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(240,240,240,0.2);
+    padding-bottom: 2px;
+    transition: color 0.2s;
+  }
+  .header-contact a:hover { color: var(--gold); }
+
+  /* NAV */
+  .nav {
+    background: var(--surface);
+    border-bottom: 1px solid var(--rule);
+    padding: 0 56px;
+    display: flex; gap: 0;
+    overflow-x: auto; scrollbar-width: none;
+    position: sticky; top: 0; z-index: 100;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a {
+    display: block; padding: 16px 22px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--muted); text-decoration: none;
+    border-bottom: 2px solid transparent; white-space: nowrap;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .nav a:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* PIECE */
+  .piece {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 80px 56px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .piece-label {
+    display: flex; align-items: center; gap: 14px; margin-bottom: 28px;
+  }
+  .piece-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px; font-weight: 900; line-height: 1;
+    color: var(--rule); letter-spacing: -2px; flex-shrink: 0;
+  }
+  .piece-meta { display: flex; flex-direction: column; gap: 4px; }
+  .piece-type {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--accent);
+  }
+  .piece-format {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px; color: var(--muted);
+  }
+
+  .piece h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 3.5vw, 36px);
+    font-weight: 700; line-height: 1.2;
+    letter-spacing: -0.3px; margin-bottom: 8px;
+  }
+  .piece h2 em { font-style: italic; color: var(--accent); }
+
+  .piece-deck {
+    font-size: 16px; color: var(--muted);
+    font-style: italic; line-height: 1.65;
+    margin-bottom: 36px;
+    border-left: 3px solid var(--gold);
+    padding-left: 16px;
+  }
+
+  .piece-body p {
+    font-size: 15.5px; line-height: 1.9;
+    color: #1a1a1a; margin-bottom: 20px;
+  }
+  .piece-body p:first-child::first-letter {
+    font-family: 'Playfair Display', serif;
+    font-size: 58px; font-weight: 900;
+    float: left; line-height: 0.82;
+    margin: 6px 10px -2px 0;
+    color: var(--accent);
+  }
+
+  .piece-body h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px; font-weight: 700;
+    margin: 36px 0 12px; color: var(--ink);
+  }
+  .piece-body h3::before { content: '— '; color: var(--gold); }
+
+  .piece-body ul { margin: 0 0 20px 22px; }
+  .piece-body li {
+    font-size: 15px; line-height: 1.8;
+    margin-bottom: 7px; color: #1a1a1a;
+  }
+
+  blockquote {
+    border-left: 4px solid var(--accent);
+    background: #f0f4f1;
+    padding: 20px 26px; margin: 32px 0;
+    font-family: 'Playfair Display', serif;
+    font-style: italic; font-size: 18px;
+    line-height: 1.6; color: var(--ink);
+  }
+
+  .callout {
+    background: var(--ink); color: #f0f0f0;
+    padding: 24px 28px; margin: 32px 0;
+    border-radius: 2px;
+  }
+  .callout-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold); display: block; margin-bottom: 8px;
+  }
+  .callout p {
+    font-size: 14px !important;
+    color: rgba(240,240,240,0.82) !important;
+    margin: 0 !important; line-height: 1.7 !important;
+  }
+  .callout p::first-letter { all: unset; }
+
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px; background: var(--rule);
+    border: 1px solid var(--rule); margin: 32px 0;
+  }
+  .stat {
+    background: var(--surface);
+    padding: 22px 18px; text-align: center;
+  }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px; font-weight: 900;
+    color: var(--accent); line-height: 1; display: block;
+  }
+  .stat-num.red { color: var(--red); }
+  .stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--muted); margin-top: 6px; display: block; line-height: 1.4;
+  }
+
+  .piece-footer {
+    margin-top: 48px; padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    display: flex; align-items: center;
+    justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  .piece-byline {
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px; color: var(--muted);
+  }
+  .piece-byline strong { color: var(--ink); }
+  .piece-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px; letter-spacing: 1.5px; text-transform: uppercase;
+    border: 1px solid var(--rule); padding: 4px 10px; color: var(--muted);
+  }
+
+  /* CTA */
+  .cta {
+    background: var(--accent);
+    padding: 72px 56px; text-align: center;
+    border-top: 4px solid var(--gold);
+  }
+  .cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(24px, 4vw, 44px);
+    font-weight: 900; color: #f0f0f0;
+    margin-bottom: 12px; line-height: 1.1;
+  }
+  .cta h2 em { font-style: italic; color: var(--gold); }
+  .cta p { font-size: 14px; color: rgba(240,240,240,0.6); margin-bottom: 32px; max-width: 440px; margin-left: auto; margin-right: auto; }
+  .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .cta-btn {
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase;
+    padding: 13px 26px; text-decoration: none; transition: all 0.15s;
+  }
+  .cta-btn.primary { background: var(--gold); color: var(--ink); }
+  .cta-btn.secondary { border: 1px solid rgba(240,240,240,0.25); color: rgba(240,240,240,0.7); }
+  .cta-btn:hover { opacity: 0.85; transform: translateY(-1px); }
+
+  strong { font-weight: 500; }
+
+  @media (max-width: 600px) {
+    .header, .piece, .nav, .cta { padding-left: 22px; padding-right: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-kicker">Forex & Trading Writing Samples · 2025</div>
+  <h1>Financial writing that<br><em>earns trust</em><br>before it earns a click.</h1>
+  <p class="header-desc">Two writing samples — one educational explainer, one market analysis — demonstrating range across forex and trading content by Success Oluwasegunfunmi Oloyede.</p>
+  <div class="header-contact">
+    <a href="mailto:oloyedesuccess64@gmail.com">oloyedesuccess64@gmail.com</a>
+    <a href="https://linkedin.com/in/success-oloyede-249109303" target="_blank">LinkedIn</a>
+    <a href="https://success-hash228.github.io/content-strategist/" target="_blank">Full Portfolio</a>
+    <a href="tel:+2349030184102">+234 903 018 4102</a>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="#sample1">01 · Educational Explainer</a>
+  <a href="#sample2">02 · Market Analysis</a>
+</nav>
+
+
+<!-- ═══════════════════════════════════════════════════
+     SAMPLE 1 — EDUCATIONAL EXPLAINER
+═══════════════════════════════════════════════════ -->
+<article class="piece" id="sample1">
+  <div class="piece-label">
+    <div class="piece-num">01</div>
+    <div class="piece-meta">
+      <span class="piece-type">Educational Explainer · Forex Fundamentals</span>
+      <span class="piece-format">Format: Long-form Blog · Beginner–Intermediate Audience · ~950 words</span>
+    </div>
+  </div>
+
+  <h2>What Moves Currency Prices?<br><em>The Forces Behind Every Forex Rate</em></h2>
+  <p class="piece-deck">Most traders watch price charts. The traders who consistently outperform them watch the forces that move those charts — and those forces are not random. Here is what actually drives currency valuations.</p>
+
+  <div class="piece-body">
+    <p>The foreign exchange market is the largest financial market on earth, processing over $7.5 trillion in daily transactions. And yet, despite its scale and sophistication, the price of any currency pair at any given moment is the product of a surprisingly finite set of forces — forces that, once understood, transform price movements from noise into information.</p>
+
+    <p>Most retail traders learn to read candlestick charts before they learn what a candlestick is actually measuring. The chart records decisions — millions of them, made every second by banks, institutions, governments, and individual traders responding to information about the world. Understanding what information drives those decisions is the foundation of every durable trading edge.</p>
+
+    <h3>Interest Rates: The Primary Driver</h3>
+    <p>No single factor influences currency valuations more consistently than interest rates. When a central bank — the Federal Reserve, the European Central Bank, the Bank of England — raises its benchmark interest rate, it increases the return available to holders of assets denominated in that currency. Capital flows toward higher returns. Demand for the currency increases. Its value appreciates relative to currencies offering lower rates.</p>
+
+    <p>This is why currency traders track central bank meetings with the intensity that equity traders track earnings reports. The Federal Open Market Committee's rate decisions move the US dollar more reliably than almost any other scheduled event. And because markets are forward-looking, it is often not the rate decision itself but the language surrounding it — the tone of the accompanying statement, the projected trajectory of future decisions — that produces the sharpest price movements.</p>
+
+    <div class="callout">
+      <span class="callout-label">Key Principle</span>
+      <p>Currency markets price in expectations, not events. By the time a rate hike is announced, most of its price impact has already occurred. The trader who moves on the announcement is almost always trading on information that is already reflected in price. The trader who reads the language two meetings ahead is trading on information that is not.</p>
+    </div>
+
+    <h3>Inflation and Purchasing Power Parity</h3>
+    <p>Inflation erodes the purchasing power of a currency. A country with persistently higher inflation than its trading partners will, over time, see its currency depreciate — because the same unit of currency buys progressively less in real terms. This is the principle of Purchasing Power Parity (PPP): in theory, exchange rates should adjust until equivalent goods cost the same amount in any two currencies.</p>
+
+    <p>In practice, PPP is a long-run tendency, not a short-run predictor. Currency markets can deviate significantly from PPP-implied levels for extended periods. But inflation differentials remain a powerful structural force in determining the long-term direction of currency pairs. A central bank that consistently allows inflation to run above target is, in effect, gradually devaluing its currency relative to those whose central banks maintain price stability.</p>
+
+    <h3>Economic Growth and Trade Balances</h3>
+    <p>A growing economy attracts foreign investment — in its equities, its bonds, its real estate, and its businesses. Foreign investors must first purchase the domestic currency to make those investments. Strong GDP growth, falling unemployment, and rising consumer confidence all tend to support currency appreciation for this reason.</p>
+
+    <p>Trade balances work through a related mechanism. A country that exports more than it imports — a trade surplus — receives more foreign currency than it sends out. That foreign currency must eventually be converted into the domestic currency, creating sustained demand that supports the exchange rate. Conversely, a persistent trade deficit creates sustained selling pressure on the domestic currency as the country continuously exports more of its own currency than it receives back.</p>
+
+    <h3>Political Stability and Risk Sentiment</h3>
+    <p>Currency markets are deeply sensitive to political risk. Elections, government transitions, policy uncertainty, geopolitical conflict, and institutional instability all affect the confidence foreign investors have in a currency as a store of value. This is why currencies in politically stable, institutionally strong economies — the US dollar, the Swiss franc, the Japanese yen — tend to appreciate during periods of global uncertainty. They function as safe havens: not because they offer the highest returns, but because investors trust that their value will be preserved even if everything else falls apart.</p>
+
+    <blockquote>"In forex, risk is not just about what is happening to a currency. It is about what is happening to every other currency simultaneously. Relative stability is often more valuable than absolute strength."</blockquote>
+
+    <h3>Market Sentiment and Positioning</h3>
+    <p>Beyond fundamentals, currency prices are also moved by what market participants collectively believe will happen — and by how those beliefs are positioned in the market. When the majority of traders hold the same directional view on a currency pair, the market becomes vulnerable to a reversal: there are few remaining buyers left to push the price further in the consensus direction, and any negative surprise can trigger a cascade of position unwinding in the opposite direction.</p>
+
+    <p>This is why monitoring the Commitments of Traders (COT) report — which shows the net positioning of large speculators in futures markets — is a valuable supplement to fundamental analysis. Extreme positioning, either long or short, is often a contrarian signal that the consensus trade is crowded and potentially vulnerable.</p>
+
+    <div class="stat-row">
+      <div class="stat"><span class="stat-num">$7.5T</span><span class="stat-label">daily forex market volume (BIS, 2022)</span></div>
+      <div class="stat"><span class="stat-num">#1</span><span class="stat-label">interest rates — most consistent currency driver</span></div>
+      <div class="stat"><span class="stat-num">~70%</span><span class="stat-label">of forex transactions involve the US dollar</span></div>
+      <div class="stat"><span class="stat-num">COT</span><span class="stat-label">report: key contrarian sentiment indicator</span></div>
+    </div>
+
+    <p>Understanding what moves currency prices does not guarantee profitable trades. Markets are influenced by all of these forces simultaneously, and they interact in ways that are rarely straightforward. But a trader who understands the forces is working with a map. A trader who only reads charts is navigating by feel in the dark. The map does not eliminate uncertainty. It makes uncertainty legible — and legible uncertainty is the only kind that can be managed.</p>
+  </div>
+
+  <div class="piece-footer">
+    <span class="piece-byline">By <strong>Success Oluwasegunfunmi Oloyede</strong> · Educational Forex Sample</span>
+    <span class="piece-tag">Forex · Education · Fundamentals</span>
+  </div>
+</article>
+
+
+<!-- ═══════════════════════════════════════════════════
+     SAMPLE 2 — MARKET ANALYSIS
+═══════════════════════════════════════════════════ -->
+<article class="piece" id="sample2">
+  <div class="piece-label">
+    <div class="piece-num">02</div>
+    <div class="piece-meta">
+      <span class="piece-type">Market Analysis · USD/NGN & Emerging Market FX</span>
+      <span class="piece-format">Format: Analytical Feature · Intermediate–Advanced Audience · ~950 words</span>
+    </div>
+  </div>
+
+  <h2>The Naira's Long Road Back:<br><em>Currency Reform, Dollar Liquidity,<br>and What Comes Next for USD/NGN</em></h2>
+  <p class="piece-deck">Nigeria's currency reform of 2023 was the most significant structural change to the naira in a generation. Two years later, the consequences are still unfolding — and the trajectory of USD/NGN tells a story about emerging market currency management that extends far beyond Nigeria's borders.</p>
+
+  <div class="piece-body">
+    <p>In June 2023, Nigeria's newly inaugurated president Bola Tinubu announced the unification of the country's multiple exchange rate windows — effectively floating the naira after years of a managed peg that had produced a widening gap between the official rate and the parallel market. The immediate consequence was dramatic: the naira lost approximately 40% of its value against the dollar within weeks, moving from around ₦465/$ to over ₦770/$ at the official window. For traders watching USD/NGN, the move represented one of the most significant emerging market currency events of 2023.</p>
+
+    <p>Understanding why it happened — and what it signals about the pair's trajectory — requires looking at the structural conditions that made the devaluation inevitable, the policy framework now governing the exchange rate, and the dollar liquidity dynamics that will determine whether the naira stabilises or continues its decline.</p>
+
+    <h3>Why the Peg Was Unsustainable</h3>
+    <p>Nigeria's multiple exchange rate system had been a source of structural economic distortion for years. The gap between the official and parallel market rates — which at its widest reached over 60% — created powerful incentives for round-tripping: obtaining dollars at the subsidised official rate and reselling them at the parallel market premium. This drained the Central Bank of Nigeria's (CBN) foreign reserves while delivering windfall profits to those with access to official-rate dollars, which in practice meant politically connected businesses and importers.</p>
+
+    <p>The mechanism was self-defeating. The CBN was spending reserves to defend an artificial rate that was simultaneously being arbitraged against. Foreign investors, unable to reliably repatriate profits at the official rate, reduced their exposure to Nigerian assets. The current account deficit widened as import demand — subsidised by the artificially cheap dollar — exceeded export revenues. The parallel rate kept widening, reflecting the market's assessment of where the naira actually belonged.</p>
+
+    <div class="callout">
+      <span class="callout-label">The Structural Problem</span>
+      <p>A managed exchange rate that diverges significantly from the market-clearing rate does not eliminate currency pressure — it defers and amplifies it. Every month the CBN defended the peg was a month in which the eventual adjustment became larger. The 2023 devaluation was not a policy failure. It was the settlement of a debt that had been accumulating for years.</p>
+    </div>
+
+    <h3>The Post-Float Dynamics</h3>
+    <p>Following the float, USD/NGN continued to depreciate through 2023 and into 2024, reaching above ₦1,500/$ at points — a level that represented a more than 200% depreciation from the pre-reform official rate. Several factors drove the continued weakness beyond the initial adjustment. Dollar liquidity remained constrained: oil revenues — Nigeria's primary source of foreign exchange — were being partially consumed by the removal of the fuel subsidy, which increased domestic petroleum demand while also requiring dollar-denominated imports. Foreign portfolio inflows, which the reform was intended to attract by eliminating the repatriation discount, returned slowly rather than immediately.</p>
+
+    <p>The CBN, under new governor Yemi Cardoso, moved to address liquidity concerns through a series of measures: clearing a backlog of unmet foreign exchange forward contracts that had accumulated under the previous administration, raising interest rates aggressively to attract portfolio capital, and improving the transparency of the official market to reduce the incentive for parallel market activity.</p>
+
+    <h3>Key Variables for USD/NGN Trajectory</h3>
+    <p>For traders and analysts monitoring the pair, several variables will determine whether the naira finds a sustainable floor or faces continued structural depreciation:</p>
+    <ul>
+      <li><strong>Oil production levels:</strong> Nigeria's OPEC quota compliance and actual production output directly determine dollar inflow from petroleum exports — the single largest source of foreign exchange. Production has consistently underperformed quota due to infrastructure theft and underinvestment. Any sustained improvement in production would provide meaningful naira support.</li>
+      <li><strong>Portfolio inflow recovery:</strong> Nigeria's removal from the FATF grey list in 2025 reduced compliance risk for international investors considering Nigerian assets. Higher real interest rates — the CBN maintained rates above 20% through much of 2024 — make naira-denominated assets comparatively attractive if investors are confident in the exchange rate framework.</li>
+      <li><strong>CBN policy credibility:</strong> Emerging market currencies live and die by central bank credibility. The market's assessment of whether the CBN will maintain its reform commitments — resisting pressure to reintroduce administrative controls during periods of naira weakness — is itself a driver of the exchange rate. Credibility is the most fragile variable and the most consequential.</li>
+      <li><strong>Global dollar strength:</strong> USD/NGN does not move in isolation. A strong dollar cycle — driven by Federal Reserve policy, global risk-off sentiment, or commodity price weakness — creates headwinds for all emerging market currencies simultaneously. Nigeria's naira is not immune to global dollar dynamics even when domestic fundamentals are improving.</li>
+    </ul>
+
+    <blockquote>"The naira's trajectory from here depends less on what Nigeria does and more on what the market believes Nigeria will do. Currency markets price commitment, not just policy. The CBN's most important tool right now is not its interest rate. It is its consistency."</blockquote>
+
+    <h3>The Broader Emerging Market Lesson</h3>
+    <p>Nigeria's experience with USD/NGN from 2023 onward is not unique in its mechanics — it is an accelerated version of a cycle that has played out in Turkey, Egypt, Argentina, and Pakistan over the same period. The common thread: managed exchange rates that diverge from equilibrium create mounting pressure, reform involves painful adjustment, and the post-reform trajectory depends critically on whether the reform is sustained or reversed under political pressure.</p>
+
+    <p>For forex traders, the lesson is that emerging market currency pairs require a different analytical framework than major pairs. Fundamentals matter more, institutional frameworks matter more, and political economy — who benefits from the current rate regime and whether they have the power to reverse reform — matters most of all. USD/NGN is not just a currency pair. It is a daily referendum on whether Nigeria's reform commitment is holding.</p>
+
+    <div class="stat-row">
+      <div class="stat"><span class="stat-num">~200%</span><span class="stat-label">NGN depreciation vs USD since 2023 reform</span></div>
+      <div class="stat"><span class="stat-num stat-num">20%+</span><span class="stat-label">CBN benchmark rate maintained through 2024</span></div>
+      <div class="stat"><span class="stat-num">$7.5B</span><span class="stat-label">FX forward backlog cleared post-reform (CBN)</span></div>
+      <div class="stat"><span class="stat-num">2025</span><span class="stat-label">Nigeria removed from FATF grey list</span></div>
+    </div>
+  </div>
+
+  <div class="piece-footer">
+    <span class="piece-byline">By <strong>Success Oluwasegunfunmi Oloyede</strong> · Forex Market Analysis Sample</span>
+    <span class="piece-tag">Forex · USD/NGN · Market Analysis · EM Currency</span>
+  </div>
+</article>
+
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Financial writing that<br><em>knows the market.</em></h2>
+  <p>Educational explainers, market analysis, trading guides, and Web3/blockchain content — available immediately.</p>
+  <div class="cta-row">
+    <a class="cta-btn primary" href="mailto:oloyedesuccess64@gmail.com">Commission a piece</a>
+    <a class="cta-btn secondary" href="https://success-hash228.github.io/content-strategist/" target="_blank">Full Portfolio</a>
+    <a class="cta-btn secondary" href="https://linkedin.com/in/success-oloyede-249109303" target="_blank">LinkedIn</a>
+  </div>
+</section>
+
+</body>
+</html>
